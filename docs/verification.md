@@ -131,7 +131,7 @@ tables in `README.md` and `docs/audit-and-scope.md`.
 - YAML/JSON parse check over candidate files: passed.
 - Personal-path/account scan: no personal absolute paths, email addresses or
   private project identifiers found in candidate files. The only repository-name
-  hit is the expected `cd mind-weaver-portfolio` installation example.
+  hit is the expected `cd mind-weaver` installation example.
 - URL scan: only expected provider/API/CDP URLs and test conversation examples.
 - `detect-secrets` 1.5.0 over git-tracked candidate files: 5 findings, all
   manually reviewed as false positives — one published artifact SHA-256 in this

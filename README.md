@@ -144,7 +144,7 @@ Python 3.11+ is recommended.
 
 ```bash
 git clone <repository-url>
-cd mind-weaver-portfolio
+cd mind-weaver
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev-lock.txt
