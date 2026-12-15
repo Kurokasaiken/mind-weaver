@@ -1,0 +1,13 @@
+id: plan
+requirements:
+  min_context: 128000
+  internal_allowed: false
+transports:
+  - api
+  - web
+preferences:
+  - direct_source
+  - low_cost
+  - low_latency
+tie_break:
+  - endpoint_id: alphabetical

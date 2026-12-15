@@ -1,0 +1,22 @@
+{
+  "chatgpt": {
+    "home_url": "https://chatgpt.com/",
+    "match_hosts": ["chatgpt.com"]
+  },
+  "claude": {
+    "home_url": "https://claude.ai/new",
+    "match_hosts": ["claude.ai"]
+  },
+  "gemini": {
+    "home_url": "https://gemini.google.com/app",
+    "match_hosts": ["gemini.google.com"]
+  },
+  "grok": {
+    "home_url": "https://grok.com/",
+    "match_hosts": ["grok.com"]
+  },
+  "deepseek": {
+    "home_url": "https://chat.deepseek.com/",
+    "match_hosts": ["chat.deepseek.com"]
+  }
+}

@@ -1,0 +1,35 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev-lock.txt
+
+      - name: Compile Python sources
+        run: python -m compileall -q scripts browser-runtime execution examples tests
+
+      - name: Run tests
+        run: pytest -q --tb=short
+
+      - name: Run execution-graph demo
+        run: ./examples/execution-graph/run_demo.sh
+
+      - name: Run reliability demo
+        run: python examples/reliability/reliability_demo.py --output-dir /tmp/mw-reliability-demo
+
+      - name: Run debate-journal demo
+        run: python examples/debate-journal/debate_journal_demo.py --output-dir /tmp/mw-debate-demo

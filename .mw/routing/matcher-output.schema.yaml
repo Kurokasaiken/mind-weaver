@@ -1,0 +1,47 @@
+name: matcher_output
+required:
+  - selected
+  - routing
+  - why
+fields:
+  selected:
+    type: dict
+    required: true
+    fields:
+      endpoint_id:
+        type: string
+        required: true
+      provider:
+        type: string
+        required: true
+      model_id:
+        type: string
+        required: true
+      transport:
+        type: string
+        required: false
+  routing:
+    type: dict
+    required: true
+    fields:
+      profile:
+        type: string
+        required: true
+      catalog_version:
+        type: integer
+        required: true
+  why:
+    type: list
+    required: true
+    item_type: string
+  alternatives:
+    type: list
+    required: false
+    item_type: dict
+    fields:
+      endpoint_id:
+        type: string
+        required: true
+      reason:
+        type: string
+        required: true

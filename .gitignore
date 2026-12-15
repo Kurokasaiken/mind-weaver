@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local environment and credentials
+.env
+*.local
+.mw/providers/
+.mw/quota-state.json
+.mw/browser-pool/
+.mw/tmp/
+.mw/runs/
+.mw/state/
+.mw/log/
+.mw/manual-dispatch/
+.mw/director-rulings.md
+.mw/desiderata.md
+.mw/deliberation-config*.yaml
+browser-runtime/.venv/
+browser-runtime/auth/
+browser-runtime/profiles/
+
+# Demo and execution output
+execution/output*/
+examples/*/output/
+examples/*/runs/
+*.log
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local verification captures (not published)
+verification-output/

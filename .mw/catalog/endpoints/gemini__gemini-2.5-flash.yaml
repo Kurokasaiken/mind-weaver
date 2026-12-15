@@ -1,0 +1,21 @@
+endpoint_id: gemini__gemini-2.5-flash
+provider: gemini
+model_id: gemini-2.5-flash
+facts:
+  context: 128000
+  cost_input_per_m: null
+  cost_output_per_m: null
+  reasoning: false
+  tool_calling: false
+  json_mode: false
+  source: direct
+  internal_allowed: false
+  status: active
+  metadata_updated_at: '2026-12-15T00:00:00+00:00'
+observations:
+  sample_size: 0
+  avg_latency_ms: null
+  timeout_rate: null
+transports:
+- api
+requires_session: false

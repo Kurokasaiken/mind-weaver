@@ -1,0 +1,58 @@
+implementation_plan:
+  id: auth-implementation
+  objective: Implement OAuth authentication system
+  phases:
+    - id: design
+      tasks:
+        - id: AUTH-000
+          goal: Define token storage interface
+          routing_profile: code
+          files:
+            - src/auth/TokenStorage.java
+          acceptance:
+            - interface compiles
+            - tests pass
+        - id: AUTH-010
+          goal: Review authentication threat model
+          routing_profile: critique
+          files:
+            - docs/auth-threat-model.md
+          acceptance:
+            - token leakage risks are enumerated
+            - refresh-token rotation decision is documented
+    - id: backend
+      tasks:
+        - id: AUTH-001
+          goal: Implement OAuth refresh flow
+          routing_profile: code
+          files:
+            - src/auth/AuthService.java
+            - src/auth/TokenProvider.java
+          acceptance:
+            - mvn test passes
+            - /oauth/refresh returns a new access token
+          depends_on:
+            - AUTH-000
+            - AUTH-010
+    - id: frontend
+      tasks:
+        - id: AUTH-002
+          goal: Add login UI
+          routing_profile: code
+          files:
+            - src/ui/LoginForm.tsx
+          acceptance:
+            - UI renders
+            - login button triggers refresh flow
+          depends_on:
+            - AUTH-001
+        - id: AUTH-003
+          goal: Add logout button
+          routing_profile: code
+          files:
+            - src/ui/LogoutButton.tsx
+          acceptance:
+            - UI renders
+            - logout clears token
+          depends_on:
+            - AUTH-001

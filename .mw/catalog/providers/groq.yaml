@@ -1,0 +1,6 @@
+provider: groq
+base_url: https://api.groq.com/openai/v1
+auth:
+  env: GROQ_API_KEY
+  type: bearer
+notes: Direct provider accessed through its OpenAI-compatible endpoint. Use is credential-dependent and subject to the operator's own account terms.

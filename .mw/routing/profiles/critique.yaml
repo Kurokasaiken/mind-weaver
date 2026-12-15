@@ -1,0 +1,13 @@
+id: critique
+requirements:
+  min_context: 64000
+  internal_allowed: false
+transports:
+  - api
+  - web
+preferences:
+  - low_cost
+  - low_latency
+  - direct_source
+tie_break:
+  - endpoint_id: alphabetical

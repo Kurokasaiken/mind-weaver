@@ -1,0 +1,22 @@
+sequenceDiagram
+    participant D as Human Director
+    participant P as Plan Compiler
+    participant V as Schema Validator
+    participant R as Endpoint Router
+    participant O as Prefect Orchestrator
+    participant X as Provider Endpoint
+    participant J as Evidence Journal
+
+    D->>P: implementation-plan.yaml
+    P->>V: execution_graph.yaml
+    V-->>P: schema validation result
+    P->>R: routing_profile per task
+    R-->>O: resolved endpoint binding
+    O->>O: build job package + idempotency keys
+    loop dependency waves
+        O->>X: execute eligible operations
+        X-->>O: success / failure / timeout
+        O->>J: provider event, usage, status
+    end
+    O->>J: result.json + parallelism_report.yaml
+    J-->>D: auditable evidence for review

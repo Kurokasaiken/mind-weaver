@@ -1,0 +1,65 @@
+name: task_package
+required:
+  - id
+  - intent
+  - scope
+  - acceptance
+  - expected_output
+fields:
+  id:
+    type: string
+    required: true
+  intent:
+    type: string
+    required: true
+  scope:
+    type: dict
+    required: true
+    fields:
+      files:
+        type: list
+        required: true
+        item_type: string
+  context:
+    type: string
+    required: false
+  dependencies:
+    type: list
+    required: false
+    item_type: string
+  acceptance:
+    type: list
+    required: true
+    item_type: string
+  invariants:
+    type: list
+    required: false
+    item_type: string
+  constraints:
+    type: list
+    required: false
+    item_type: string
+  approach_notes:
+    type: list
+    required: false
+    item_type: string
+  expected_output:
+    type: string
+    required: true
+  routing_profile:
+    type: string
+    required: false
+  parallelism:
+    type: dict
+    required: false
+    fields:
+      candidate:
+        type: bool
+        required: true
+      confidence:
+        type: float
+        required: true
+      reason:
+        type: list
+        required: false
+        item_type: string

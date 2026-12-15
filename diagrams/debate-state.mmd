@@ -1,0 +1,17 @@
+stateDiagram-v2
+    [*] --> clarification
+    clarification --> debate: validated phase_transition
+    debate --> convergence: validated phase_transition
+    convergence --> converged: artifact hash + electorate acceptance + no open objections
+    debate --> waiting_for_director: director_question without answer
+    waiting_for_director --> debate: director_answer
+    debate --> decision_memo: Director terminates with rationale
+    debate --> aborted: typed abort record
+    converged --> [*]
+    decision_memo --> [*]
+    aborted --> [*]
+
+    note right of debate
+      events.jsonl and per-provider conversation journals
+      are authoritative. state.json is derived and rebuilt.
+    end note

@@ -1,0 +1,6 @@
+provider: gemini
+base_url: https://generativelanguage.googleapis.com/v1beta/openai
+auth:
+  env: GEMINI_API_KEY
+  type: bearer
+notes: Direct provider accessed through its OpenAI-compatible endpoint. Use is credential-dependent and subject to the operator's own account terms.

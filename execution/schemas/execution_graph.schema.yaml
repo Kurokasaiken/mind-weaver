@@ -1,0 +1,90 @@
+name: execution_graph
+required:
+  - id
+  - source_plan_id
+  - waves
+  - task_packages
+fields:
+  id:
+    type: string
+    required: true
+  source_plan_id:
+    type: string
+    required: true
+  objective:
+    type: string
+    required: false
+  waves:
+    type: list
+    required: true
+    item_type: dict
+    fields:
+      id:
+        type: string
+        required: true
+      tasks:
+        type: list
+        required: true
+        item_type: string
+  task_packages:
+    type: list
+    required: true
+    item_type: dict
+    fields:
+      id:
+        type: string
+        required: true
+      intent:
+        type: string
+        required: true
+      scope:
+        type: dict
+        required: true
+        fields:
+          files:
+            type: list
+            required: true
+            item_type: string
+      context:
+        type: string
+        required: false
+      dependencies:
+        type: list
+        required: false
+        item_type: string
+      acceptance:
+        type: list
+        required: true
+        item_type: string
+      invariants:
+        type: list
+        required: false
+        item_type: string
+      constraints:
+        type: list
+        required: false
+        item_type: string
+      approach_notes:
+        type: list
+        required: false
+        item_type: string
+      expected_output:
+        type: string
+        required: true
+      routing_profile:
+        type: string
+        required: false
+      parallelism:
+        type: dict
+        required: false
+        fields:
+          candidate:
+            type: bool
+            required: true
+          confidence:
+            type: float
+            required: true
+          reason:
+            type: list
+            required: false
+            item_type: string

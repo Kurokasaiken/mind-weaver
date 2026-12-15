@@ -1,0 +1,13 @@
+id: code
+requirements:
+  min_context: 64000
+  internal_allowed: false
+transports:
+  - api
+  - web
+preferences:
+  - low_latency
+  - low_cost
+  - direct_source
+tie_break:
+  - endpoint_id: alphabetical

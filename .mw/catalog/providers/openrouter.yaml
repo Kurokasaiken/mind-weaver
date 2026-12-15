@@ -1,0 +1,6 @@
+provider: openrouter
+base_url: https://openrouter.ai/api/v1
+auth:
+  env: OPENROUTER_API_KEY
+  type: bearer
+notes: Aggregator; data may be routed to third-party providers. Pricing and limits are OpenRouter's own.

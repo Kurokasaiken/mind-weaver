@@ -1,0 +1,20 @@
+flowchart LR
+    Director[Human Director\nintent, priority, acceptance] --> Planner[Implementation Plan]
+    Planner --> Compiler[execution-strategist\nplan compiler]
+    Compiler --> Graph[Execution Graph\nvalidated YAML]
+    Graph --> Router[Endpoint Router\ncatalog facts + routing profiles]
+    Router --> Job[Job Package\nexecution contract]
+    Job --> Orchestrator[Prefect Orchestrator\ndependency waves]
+
+    Orchestrator --> Reliability[Operation Runner\nretry, idempotency, dead-letter]
+    Reliability --> API[API Providers\nGroq, Gemini, OpenRouter, Anthropic]
+    Reliability --> Web[Web-Session Providers]
+
+    Web --> BrowserRuntime[Browser Runtime\nCDP, tab leases, provider adapters]
+    BrowserRuntime --> Journals[Debate Journals\nevents.jsonl + conversations/*.jsonl]
+    Orchestrator --> Evidence[Run Evidence\nmanifest, logs, usage, provider events]
+    Journals --> Checkpoint[state.json\nrebuildable checkpoint]
+
+    MCP[MCP Adapter\ntyped tools, validation, redaction] --> BrowserRuntime
+    Director -. questions, rulings, acceptance .-> Journals
+    Evidence -. audit and review .-> Director

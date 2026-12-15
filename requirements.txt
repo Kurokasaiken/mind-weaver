@@ -1,0 +1,8 @@
+# Direct runtime dependencies. Prefer requirements-lock.txt for reproducible installs.
+requests==2.32.3
+PyYAML==6.0.3
+python-dotenv==1.2.2
+prefect==3.9.0
+playwright==1.65.3
+mcp==1.23.3
+pydantic==2.14.4
