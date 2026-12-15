@@ -37,7 +37,7 @@ compileall-ok
 ### Unit and integration tests
 
 ```text
-104 passed, 1 warning in 16.72s
+104 passed, 1 warning in 16.22s
 ```
 
 The warning is a third-party `pydantic_settings` forward-reference warning

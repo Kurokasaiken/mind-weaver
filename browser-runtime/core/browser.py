@@ -96,7 +96,7 @@ def _is_cdp_reachable(port: int) -> bool:
 def _process_command(pid: str) -> str:
     try:
         result = subprocess.run(
-            ["ps", "-p", str(pid), "-o", "command="],
+            ["ps", "-ww", "-p", str(pid), "-o", "command="],
             capture_output=True,
             text=True,
             check=False,

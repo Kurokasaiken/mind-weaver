@@ -154,7 +154,7 @@ def _chrome_pids_for_profile(profile: Path) -> List[int]:
     pattern = re.compile(rf"--user-data-dir={re.escape(str(profile))}(\s|$)")
     try:
         out = subprocess.run(
-            ["ps", "-axo", "pid=,command="], capture_output=True, text=True, check=False
+            ["ps", "-ww", "-axo", "pid=,command="], capture_output=True, text=True, check=False
         )
     except Exception:
         return []
@@ -177,7 +177,7 @@ def _verify_pid_identity(pid: int, profile: Path) -> bool:
 
     try:
         out = subprocess.run(
-            ["ps", "-o", "command=", "-p", str(pid)],
+            ["ps", "-ww", "-o", "command=", "-p", str(pid)],
             capture_output=True,
             text=True,
             check=False,

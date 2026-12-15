@@ -80,6 +80,8 @@ but several portability/correctness fixes were applied and covered by tests:
   kill unrecognized foreign processes;
 - browser lease bookkeeping can be isolated through `MW_REGISTRY_DIR` instead
   of requiring a specific machine layout;
+- process command scans used for browser identity checks request wide `ps`
+  output so long Linux command lines are not truncated before matching;
 - job-package schema validation was aligned with the orchestrator's actual
   artifact shape, and unresolved endpoint bindings now fail closed;
 - fan-in reduction classifies operations without attempts as pending instead
