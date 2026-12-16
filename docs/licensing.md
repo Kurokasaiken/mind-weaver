@@ -1,17 +1,18 @@
 # Licensing Position
 
-No license has been selected or approved for this portfolio edition yet.
+This portfolio edition is released under the **Apache License 2.0**.
 
-Recommendation before public release: **Apache License 2.0**.
+The canonical license text is in [`LICENSE`](../LICENSE). The README links to
+that file and states the same license so repository viewers see a consistent
+licensing position.
 
-Rationale:
+Rationale for Apache License 2.0:
 
 - permissive enough for portfolio review and reuse;
 - explicit patent grant;
 - clearer contribution/redistribution language than informal public posting;
 - common and understandable to engineering reviewers.
 
-Alternative: **MIT License**, if maximum simplicity is preferred.
-
-Until the owner explicitly chooses a license and a `LICENSE` file is added,
-the repository should be treated as all-rights-reserved preview material.
+No `NOTICE` file is included. The portable extraction does not carry a separate
+`NOTICE` file or vendored third-party source tree requiring additional notice
+preservation; dependencies are declared through the requirements files instead.
