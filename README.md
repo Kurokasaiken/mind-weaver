@@ -15,6 +15,8 @@ state, validation, retries, evidence and auditability.
 > AI agents proposed and implemented code under review. This repository does
 > not claim that the owner manually wrote every implementation line.
 
+**Demo:** see the credential-free [Reproducible demonstrations](#reproducible-demonstrations).
+
 ## Why this project exists
 
 Modern AI-assisted engineering often fails operationally rather than
@@ -209,8 +211,10 @@ context/            runtime notes and provider quirks evidence
   and provider availability.
 - The portable demos intentionally prove orchestration, reliability and
   persistence without claiming live model quality.
-- No license has been selected yet. Until a license is added, treat the code as
-  all-rights-reserved preview material.
+
+## License
+
+Mind Weaver is released under the [Apache License 2.0](LICENSE).
 
 ## Documentation
 
