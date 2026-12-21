@@ -1,41 +1,39 @@
-# Mind Weaver — Human-in-the-Loop AI Orchestration Platform
+# Mind Weaver — Human-in-the-Loop AI Orchestration
 
-Mind Weaver is a script-centric platform for coordinating multiple AI providers
-and agents through explicit execution contracts, dependency-aware workflows,
-persistent deliberation journals and human decision authority.
+**AI work fails when the original objective gets lost between prompts, tools
+and sessions — and the human ends up holding everything together.**
 
-It is not a chatbot, prompt collection or autonomous agent replacement. The
-central design constraint is that the human Director keeps authority over
-intent, priorities, scope and acceptance, while software handles coordination,
-state, validation, retries, evidence and auditability.
+Mind Weaver keeps the main objective in focus, reduces the cognitive load on
+the user, clarifies goals that are not yet clear even in the user's mind, and
+challenges assumptions with constructive alternative viewpoints. Clarification,
+multi-AI deliberation and planning come first; only after **explicit human
+approval** does execution start, with persistent memory, journals and evidence
+to avoid classic AI failure modes.
 
-> **Portfolio provenance.** Mind Weaver was developed through AI coding agents
-> under the direction of the product owner/system designer. The owner defined
-> requirements, architectural direction, constraints and acceptance decisions;
-> AI agents proposed and implemented code under review. This repository does
-> not claim that the owner manually wrote every implementation line.
+```
+Objective → Clarification → Exploration & multi-AI deliberation → Planning
+→ Explicit human approval → Controlled execution → Verification & evidence
+```
 
-**Demo:** see the credential-free [Reproducible demonstrations](#reproducible-demonstrations).
+The pipeline is conditional: simple informational requests do not need full
+deliberation. Questions, objections and rulings are first-class workflow
+objects, not chat noise — a gate that only understands yes/no just moves the
+real review back into chat.
 
-## Why this project exists
+It is not a chatbot or an ordinary multi-agent wrapper. The human Director
+keeps authority over intent, priorities, scope and acceptance; software handles
+coordination, state, validation, retries, evidence and auditability.
 
-Modern AI-assisted engineering often fails operationally rather than
-intellectually: provider calls time out, duplicate side effects appear after
-retries, parallel work loses provenance, web sessions expire, browser tabs are
-reused incorrectly, and a human reviewer cannot reconstruct what happened.
-Mind Weaver addresses those problems as first-class engineering concerns.
+**Real-world proof:** [Wanderlust: Triumph](https://github.com/Kurokasaiken/wanderlust-triumph-portfolio),
+a fantasy strategy game directed and built with the private, evolving Mind
+Weaver workflow. This public repository is a sanitized extraction and does not
+expose the entire private implementation.
 
-Key capabilities demonstrated here:
+> Portfolio provenance: developed through AI coding agents under the direction
+> of Fausto Boni (requirements, architecture, constraints, acceptance). Not
+> claimed: every line manually written, production deployment, live model quality.
 
-- Compile implementation plans into validated execution graphs.
-- Resolve model/provider endpoints through catalog facts and routing policy.
-- Execute dependency waves through Prefect with execution contracts.
-- Apply retry, idempotency, dead-letter and late-result reconciliation rules.
-- Persist run evidence in append-only journals and machine-readable reports.
-- Coordinate browser-session providers through CDP with run-scoped tab leases.
-- Persist multi-provider deliberation state with semantic transition guards.
-- Expose a typed MCP adapter with input validation and secret redaction.
-- Preserve human questions, rulings, objections and acceptance in the workflow.
+Demo: three credential-free reproducible demonstrations below.
 
 ## Architecture in one minute
 
