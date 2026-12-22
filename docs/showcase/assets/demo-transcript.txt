@@ -1,0 +1,42 @@
+Mind Weaver execution-graph demo — captured from an actual local run
+Command: ./examples/execution-graph/run_demo.sh
+Boundary: dry-run, live=false; no provider request, patch, or task test.
+The displayed “completed” states are simulated dry-run outcomes.
+
+[OK] execution graph: examples/execution-graph/output/execution_graph.yaml
+[OK] strategy record: examples/execution-graph/output/strategy_record.yaml
+[INFO] generated 5 task packages, 3 waves
+[OK] examples/execution-graph/output/execution_graph.yaml is valid against ./execution/schemas/execution_graph.schema.yaml
+[OK] resolved execution graph written to examples/execution-graph/output/resolved_execution_graph.yaml
+23:21:22.891 | INFO    | prefect - Starting temporary server on http://127.0.0.1:8823
+See https://docs.prefect.io/v3/concepts/server#how-to-guides for more information on running a dedicated Prefect server.
+23:21:30.114 | INFO    | Flow run 'agate-penguin' - Beginning flow run 'agate-penguin' for flow 'mind_weaver_orchestrate'
+23:21:30.146 | INFO    | Task run 'execute_operation-007' - Starting operation AUTH-000 (provider=gemini, model=gemini-2.5-flash, profile=code)
+23:21:30.147 | INFO    | Task run 'execute_operation-007' - Operation AUTH-000 completed in dry-run mode
+23:21:30.149 | INFO    | Task run 'execute_operation-007' - Finished in state Completed()
+23:21:30.150 | INFO    | Task run 'execute_operation-a87' - Starting operation AUTH-010 (provider=gemini, model=gemini-2.5-flash, profile=critique)
+23:21:30.150 | INFO    | Task run 'execute_operation-a87' - Operation AUTH-010 completed in dry-run mode
+23:21:30.153 | INFO    | Task run 'execute_operation-a87' - Finished in state Completed()
+23:21:30.166 | INFO    | Task run 'execute_operation-6f2' - Starting operation AUTH-001 (provider=gemini, model=gemini-2.5-flash, profile=code)
+23:21:30.167 | INFO    | Task run 'execute_operation-6f2' - Operation AUTH-001 completed in dry-run mode
+23:21:30.170 | INFO    | Task run 'execute_operation-6f2' - Finished in state Completed()
+23:21:30.180 | INFO    | Task run 'execute_operation-14f' - Starting operation AUTH-002 (provider=gemini, model=gemini-2.5-flash, profile=code)
+23:21:30.181 | INFO    | Task run 'execute_operation-14f' - Operation AUTH-002 completed in dry-run mode
+23:21:30.182 | INFO    | Task run 'execute_operation-c93' - Starting operation AUTH-003 (provider=gemini, model=gemini-2.5-flash, profile=code)
+23:21:30.183 | INFO    | Task run 'execute_operation-c93' - Operation AUTH-003 completed in dry-run mode
+23:21:30.185 | INFO    | Task run 'execute_operation-14f' - Finished in state Completed()
+23:21:30.187 | INFO    | Task run 'execute_operation-c93' - Finished in state Completed()
+23:21:30.217 | INFO    | Flow run 'agate-penguin' - Result saved to examples/execution-graph/output/orchestrated/mworchestrate-20261221-222130/result.json
+23:21:31.127 | INFO    | Flow run 'agate-penguin' - Finished in state Completed()
+AUTH-000: completed
+AUTH-010: completed
+AUTH-001: completed
+AUTH-002: completed
+AUTH-003: completed
+23:21:31.140 | INFO    | prefect - Stopping temporary server on http://127.0.0.1:8823
+[OK] examples/execution-graph/output/orchestrated/mworchestrate-20261221-222130/job_package.yaml is valid against ./execution/schemas/job_package.schema.yaml
+
+Demo completed. Inspect:
+  examples/execution-graph/output/execution_graph.yaml
+  examples/execution-graph/output/resolved_execution_graph.yaml
+  examples/execution-graph/output/orchestrated/

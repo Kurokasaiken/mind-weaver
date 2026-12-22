@@ -1,0 +1,22 @@
+flowchart LR
+    subgraph NOW["IMPLEMENTED TODAY · demo path"]
+        Plan["Plan input"]
+        Compile["Compile + validate + route"]
+        DryRun["Dry-run evidence"]
+        Plan --> Compile --> DryRun
+    end
+
+    subgraph FUTURE["PLANNED CONCEPT · not shipped or scheduled"]
+        Review["Human review<br/>scope + acceptance"]
+        Agent["Host-agent work<br/>after an explicit real gate"]
+        Tests["Run target tests<br/>against changed code"]
+        Inspect["Human reviews<br/>diff + evidence"]
+        Review -.-> Agent -.-> Tests -.-> Inspect
+    end
+
+    DryRun -. "direction only" .-> Review
+
+    classDef implemented fill:#192526,stroke:#83D2B5,color:#E7EEE8
+    classDef future fill:#192526,stroke:#D8AF72,stroke-dasharray:5 5,color:#E7EEE8
+    class Plan,Compile,DryRun implemented
+    class Review,Agent,Tests,Inspect future

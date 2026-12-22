@@ -24,16 +24,26 @@ It is not a chatbot or an ordinary multi-agent wrapper. The human Director
 keeps authority over intent, priorities, scope and acceptance; software handles
 coordination, state, validation, retries, evidence and auditability.
 
-**Real-world proof:** [Wanderlust: Triumph](https://github.com/Kurokasaiken/wanderlust-triumph-portfolio),
-a fantasy strategy game directed and built with the private, evolving Mind
-Weaver workflow. This public repository is a sanitized extraction and does not
-expose the entire private implementation.
+This describes the project's governance intent, not a claim that every public
+CLI path enforces a binding approval gate. The execution-graph demo below is a
+dry-run and does not apply or test code.
+
+**Applied to a real project.** Mind Weaver's private, evolving workflow is used to direct [Wanderlust: Triumph](https://github.com/Kurokasaiken/wanderlust-triumph-portfolio), an independent game developed over time. Wanderlust is not a controlled benchmark, and the public repository does not expose or independently verify the complete private process. Selected recorded cases describe what was demonstrated and what remains open.
 
 > Portfolio provenance: developed through AI coding agents under the direction
 > of Fausto Boni (requirements, architecture, constraints, acceptance). Not
 > claimed: every line manually written, production deployment, live model quality.
 
+Start with the [visual showcase](docs/showcase/README.md) for a runnable
+walkthrough, diagrams and captured evidence.
+
 Demo: three credential-free reproducible demonstrations below.
+
+![Execution-graph demo evidence board (dry-run: `completed` labels are simulated, no provider calls, no patches)](docs/showcase/assets/execution-demo-board.png)
+
+> The execution-graph demo is a dry-run. Its `completed` labels are simulated
+> orchestration statuses: it sends no provider request, applies no code patch
+> and does not run the sample task acceptance tests.
 
 ## Architecture in one minute
 
@@ -143,7 +153,7 @@ authoritative journals. See
 Python 3.11+ is recommended.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Kurokasaiken/mind-weaver.git
 cd mind-weaver
 python3 -m venv .venv
 source .venv/bin/activate

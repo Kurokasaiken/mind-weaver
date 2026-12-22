@@ -1,0 +1,12 @@
+flowchart LR
+    Plan["Human-authored implementation plan<br/>5 declared tasks"]
+    Compile["execution-strategist<br/>task packages + dependency waves"]
+    Validate["Schema validation<br/>execution graph"]
+    Route["Endpoint resolution<br/>sample catalog + routing profiles"]
+    Orchestrate["Prefect orchestration<br/>dry-run, no --live"]
+    Evidence["Run evidence<br/>job package · result · events · wave report"]
+
+    Plan --> Compile --> Validate --> Route --> Orchestrate --> Evidence
+
+    Boundary["No provider call<br/>No patch applied<br/>No task acceptance test"]
+    Orchestrate -. "simulated statuses" .-> Boundary

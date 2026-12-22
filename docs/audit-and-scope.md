@@ -165,8 +165,6 @@ part of this repository:
 
 ## Known limitations before publication
 
-- The repository has no license yet. Until one is chosen, it should be treated
-  as all-rights-reserved preview material.
 - Browser automation is inherently sensitive to provider UI changes.
 - Live provider behavior depends on account quotas, model availability and
   external service reliability.
